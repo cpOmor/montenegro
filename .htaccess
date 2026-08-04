@@ -1,0 +1,10 @@
+RewriteEngine On
+
+# Allow direct access to existing files and directories
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Rewrite index and check-status
+RewriteRule ^index/?$ index.php [L,QSA]
+RewriteRule ^check-status/?$ check-status.php [L,QSA]
+RewriteRule ^verify/?$ check-status.php [L,QSA]
