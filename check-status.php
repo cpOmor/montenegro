@@ -620,7 +620,7 @@ if ($record === null) {
                 if (str_starts_with($photo, 'http://') || str_starts_with($photo, 'https://')) {
                     $photoUrl = $photo;
                 } else {
-                    $photoUrl = '/main-site/api/uploads/applicants/' . $photo;
+                    $photoUrl = 'https://visaguro.com/api/uploads/applicants/' . $photo;
                 }
             }
 
